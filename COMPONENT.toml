@@ -1,0 +1,8 @@
+[component]
+name = "efi-boot"
+version = "0.1.0"
+category = "boot"
+description = "Unified EFI boot entry manager with generation-aware ordering"
+maintainer = "AaryanSinghChauhan09"
+license = "GPL-3.0-or-later"
+rolling = true
