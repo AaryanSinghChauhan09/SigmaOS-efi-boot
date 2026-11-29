@@ -101,6 +101,11 @@ impl BootManager {
     pub fn entry_count(&self) -> usize {
         self.entries.len()
     }
+
+    /// All boot entries in registration order.
+    pub fn entries(&self) -> &[BootEntry] {
+        &self.entries
+    }
 }
 
 impl Default for BootManager {
