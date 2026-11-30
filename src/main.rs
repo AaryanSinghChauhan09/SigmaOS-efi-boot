@@ -14,7 +14,9 @@ fn state_path() -> PathBuf {
     let base = env::var_os("XDG_STATE_HOME")
         .map(PathBuf::from)
         .unwrap_or_else(|| {
-            let mut p = env::var_os("HOME").map(PathBuf::from).unwrap_or_else(|| PathBuf::from("/tmp"));
+            let mut p = env::var_os("HOME")
+                .map(PathBuf::from)
+                .unwrap_or_else(|| PathBuf::from("/tmp"));
             p.push(".local/state");
             p
         });
@@ -89,12 +91,19 @@ fn main() {
             }
             "list" => {
                 for e in mgr.entries() {
-                    let marker = if mgr.active_entry().map(|a| a.label.as_str()) == Some(e.label.as_str()) {
-                        "*"
-                    } else {
-                        " "
-                    };
-                    println!("{} {} -> {} [{}]", marker, e.label, e.path.display(), e.cmdline);
+                    let marker =
+                        if mgr.active_entry().map(|a| a.label.as_str()) == Some(e.label.as_str()) {
+                            "*"
+                        } else {
+                            " "
+                        };
+                    println!(
+                        "{} {} -> {} [{}]",
+                        marker,
+                        e.label,
+                        e.path.display(),
+                        e.cmdline
+                    );
                 }
                 if mgr.entry_count() == 0 {
                     println!("(empty)");
