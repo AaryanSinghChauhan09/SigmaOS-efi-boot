@@ -1,6 +1,6 @@
 ---
 name: sigmaos-efi-boot-maintenance
-description: Maintain SigmaOS-efi-boot (system): Unified EFI boot entry manager with generation-aware ordering
+description: "Maintain SigmaOS-efi-boot (system): Unified EFI boot entry manager with generation-aware ordering"
 ---
 
 # SigmaOS-efi-boot Maintenance & Parity Skill
