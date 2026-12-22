@@ -6,7 +6,7 @@ Unified EFI boot entry manager with generation-aware ordering
 
 SigmaOS-efi-boot is a SigmaOS component. **Category:** boot
 
-**Provides:** (none declared)
+**Provides:** `sigma-efi`, `sigmaos-efi-boot`
 
 **Depends on:** (none)
 
