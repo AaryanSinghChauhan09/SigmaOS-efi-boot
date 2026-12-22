@@ -3,7 +3,7 @@ name = "sigmaos_efi_boot"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS EFI Boot — unified EFI boot entry manager with generation-aware ordering"
+description = "Unified EFI boot entry manager with generation-aware ordering"
 
 [lib]
 path = "src/lib.rs"
