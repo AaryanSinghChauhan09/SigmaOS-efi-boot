@@ -1,9 +1,9 @@
 # SigmaOS-efi-boot
 
 - **Description:** Unified EFI boot entry manager with generation-aware ordering
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~330 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigma-efi`, `sigmaos-efi-boot`
 
 ## CLI
