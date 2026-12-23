@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-efi-boot"
 version = "0.1.0"
-category = "boot"
+category = "Boot"
 description = "Unified EFI boot entry manager with generation-aware ordering"
 maintainer = "AaryanSinghChauhan09"
 language = "rust"
