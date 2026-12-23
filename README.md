@@ -4,6 +4,7 @@
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~330 non-empty LOC
 - **Tests:** none detected
+- **Provides:** `sigma-efi`, `sigmaos-efi-boot`
 
 ## CLI
 
