@@ -63,6 +63,16 @@ Architectural and reliability patterns inspired by mature open-source components
 2. Add QEMU/OVMF hardware-in-the-loop and fault-injection tests covering corrupted metadata and partial-write recovery.
 3. Integrate cleanly with `SigmaOS-system` and `SigmaOS-ISO` boot profiles for end-to-end verified boot.
 
+### Debian-Track Readiness (Debian/Mint-style stability)
+
+1. **Firmware coverage** — UEFI boot is exercised end-to-end by
+   `debian-installer-e2e.yml` `firmware=uefi` (OVMF pflash + the ISO's
+   own GRUB EFI path, then OVMF boot of the installed disk).
+2. **Installed-system parity** — Debian `grub-efi` installs register an
+   `efibootmgr` entry on the ESP and keep the real config in
+   `/boot/grub/grub.cfg`; preserve those semantics so OVMF finds the
+   installed system without NVRAM reset issues.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
